@@ -1,29 +1,6 @@
 {
- "updated": "2026-11-28T17:35:42+00:00",
+ "updated": "2026-11-28T23:43:00+00:00",
  "upcoming": [
-  {
-   "id": 27914852,
-   "start": "2026-11-29T13:00:00.000Z",
-   "status": "upcoming",
-   "competition": "Women Div 1 - Primera Mujeres",
-   "round": "League Matches",
-   "ground": "Corimayo",
-   "overs": 20,
-   "a": {
-    "name": "San Albano (Women)",
-    "logo": "data/img/team-b1ac3c920016.webp",
-    "score": ""
-   },
-   "b": {
-    "name": "Lomas-W ",
-    "logo": "data/img/team-ffd9f727053a.webp",
-    "score": ""
-   },
-   "winner": "",
-   "winBy": "",
-   "result": "",
-   "url": "https://www.cricketargentina.com/match/27914852"
-  },
   {
    "id": 27914854,
    "start": "2026-11-29T12:00:00.000Z",
@@ -46,6 +23,29 @@
    "winBy": "",
    "result": "",
    "url": "https://www.cricketargentina.com/match/27914854"
+  },
+  {
+   "id": 27914852,
+   "start": "2026-11-29T13:00:00.000Z",
+   "status": "upcoming",
+   "competition": "Women Div 1 - Primera Mujeres",
+   "round": "League Matches",
+   "ground": "Corimayo",
+   "overs": 20,
+   "a": {
+    "name": "San Albano (Women)",
+    "logo": "data/img/team-b1ac3c920016.webp",
+    "score": ""
+   },
+   "b": {
+    "name": "Lomas-W ",
+    "logo": "data/img/team-ffd9f727053a.webp",
+    "score": ""
+   },
+   "winner": "",
+   "winBy": "",
+   "result": "",
+   "url": "https://www.cricketargentina.com/match/27914852"
   },
   {
    "id": 27955545,
@@ -96,29 +96,6 @@
  ],
  "results": [
   {
-   "id": 28568379,
-   "start": "2026-11-28T12:58:41.000Z",
-   "status": "past",
-   "competition": "Division 2 (Segunda Division)",
-   "round": "League Matches",
-   "ground": "Pinazo",
-   "overs": 20,
-   "a": {
-    "name": "Belgrano A (Div. 2)",
-    "logo": "data/img/team-1bcd19dde736.webp",
-    "score": "178/9"
-   },
-   "b": {
-    "name": "Hurlingham Club (Div. 2)",
-    "logo": "data/img/team-4985a004330d.webp",
-    "score": "148/10"
-   },
-   "winner": "Belgrano A (Div. 2)",
-   "winBy": "30 runs",
-   "result": "resulted",
-   "url": "https://www.cricketargentina.com/match/28568379"
-  },
-  {
    "id": 28523191,
    "start": "2026-11-28T13:15:57.000Z",
    "status": "past",
@@ -140,6 +117,29 @@
    "winBy": "14 runs",
    "result": "resulted",
    "url": "https://www.cricketargentina.com/match/28523191"
+  },
+  {
+   "id": 28568379,
+   "start": "2026-11-28T12:58:41.000Z",
+   "status": "past",
+   "competition": "Division 2 (Segunda Division)",
+   "round": "League Matches",
+   "ground": "Pinazo",
+   "overs": 20,
+   "a": {
+    "name": "Belgrano A (Div. 2)",
+    "logo": "data/img/team-1bcd19dde736.webp",
+    "score": "178/9"
+   },
+   "b": {
+    "name": "Hurlingham Club (Div. 2)",
+    "logo": "data/img/team-4985a004330d.webp",
+    "score": "148/10"
+   },
+   "winner": "Belgrano A (Div. 2)",
+   "winBy": "30 runs",
+   "result": "resulted",
+   "url": "https://www.cricketargentina.com/match/28568379"
   },
   {
    "id": 28568449,
@@ -165,6 +165,52 @@
    "url": "https://www.cricketargentina.com/match/28568449"
   },
   {
+   "id": 28523143,
+   "start": "2026-11-28T17:19:00.000Z",
+   "status": "past",
+   "competition": "Division 1 - Primera Masculina",
+   "round": "League Matches",
+   "ground": "Corimayo",
+   "overs": 20,
+   "a": {
+    "name": "San Albano (Div. 1)",
+    "logo": "data/img/team-629d64071a4a.webp",
+    "score": "155/5"
+   },
+   "b": {
+    "name": "Belgrano Bears",
+    "logo": "data/img/team-3aaec4b37d5c.webp",
+    "score": "160/4"
+   },
+   "winner": "Belgrano Bears",
+   "winBy": "6 wickets",
+   "result": "resulted",
+   "url": "https://www.cricketargentina.com/match/28523143"
+  },
+  {
+   "id": 28523159,
+   "start": "2026-11-28T18:02:00.000Z",
+   "status": "past",
+   "competition": "Division 1 - Primera Masculina",
+   "round": "League Matches",
+   "ground": "St Georges Quilmes",
+   "overs": 20,
+   "a": {
+    "name": "Lomas (Div. 1)",
+    "logo": "data/img/team-f18a78238353.webp",
+    "score": "139/9"
+   },
+   "b": {
+    "name": "Old Georgian Club (Div. 1)",
+    "logo": "data/img/team-e4dcffb1e80b.webp",
+    "score": "132/6"
+   },
+   "winner": "Lomas (Div. 1)",
+   "winBy": "7 runs",
+   "result": "resulted",
+   "url": "https://www.cricketargentina.com/match/28523159"
+  },
+  {
    "id": 28476132,
    "start": "2026-11-23T13:11:59.000Z",
    "status": "past",
@@ -186,52 +232,6 @@
    "winBy": "8 wickets",
    "result": "resulted",
    "url": "https://www.cricketargentina.com/match/28476132"
-  },
-  {
-   "id": 28420468,
-   "start": "2026-11-21T13:06:00.000Z",
-   "status": "past",
-   "competition": "Division 2 (Segunda Division)",
-   "round": "League Matches",
-   "ground": "Corimayo",
-   "overs": 20,
-   "a": {
-    "name": "San Albano (Div. 2)",
-    "logo": "data/img/team-47121b13b4fb.webp",
-    "score": "135/7"
-   },
-   "b": {
-    "name": "Hurlingham Club (Div. 2)",
-    "logo": "data/img/team-4985a004330d.webp",
-    "score": "136/6"
-   },
-   "winner": "Hurlingham Club (Div. 2)",
-   "winBy": "4 wickets",
-   "result": "Resulted",
-   "url": "https://www.cricketargentina.com/match/28420468"
-  },
-  {
-   "id": 28355966,
-   "start": "2026-11-21T17:31:07.000Z",
-   "status": "past",
-   "competition": "Division 1 - Primera Masculina",
-   "round": "League Matches",
-   "ground": "Corimayo",
-   "overs": 20,
-   "a": {
-    "name": "Hurlingham Club (Div. 2)",
-    "logo": "data/img/team-4985a004330d.webp",
-    "score": "99/10"
-   },
-   "b": {
-    "name": "San Albano (Div. 1)",
-    "logo": "data/img/team-629d64071a4a.webp",
-    "score": "100/2"
-   },
-   "winner": "San Albano (Div. 1)",
-   "winBy": "8 wickets",
-   "result": "resulted",
-   "url": "https://www.cricketargentina.com/match/28355966"
   }
  ],
  "news": [
