@@ -1,6 +1,29 @@
 {
- "updated": "2026-11-29T07:33:04+00:00",
+ "updated": "2026-11-29T17:55:02+00:00",
  "upcoming": [
+  {
+   "id": 27914852,
+   "start": "2026-11-29T13:18:00.000Z",
+   "status": "live",
+   "competition": "Women Div 1 - Primera Mujeres",
+   "round": "League Matches",
+   "ground": "Corimayo",
+   "overs": 20,
+   "a": {
+    "name": "Lomas-W ",
+    "logo": "data/img/team-ffd9f727053a.webp",
+    "score": "175/3"
+   },
+   "b": {
+    "name": "San Albano (Women)",
+    "logo": "data/img/team-b1ac3c920016.webp",
+    "score": "141/5"
+   },
+   "winner": "",
+   "winBy": "",
+   "result": "",
+   "url": "https://www.cricketargentina.com/match/27914852"
+  },
   {
    "id": 27955545,
    "start": "2026-12-05T14:00:00.000Z",
@@ -49,6 +72,29 @@
   }
  ],
  "results": [
+  {
+   "id": 27914854,
+   "start": "2026-11-29T12:00:00.000Z",
+   "status": "past",
+   "competition": "Women Div 1 - Primera Mujeres",
+   "round": "League Matches",
+   "ground": "Pinazo",
+   "overs": 20,
+   "a": {
+    "name": "Bedes-W",
+    "logo": "data/img/team-b9f37a658e40.webp",
+    "score": "93/5"
+   },
+   "b": {
+    "name": "Belgrano-W",
+    "logo": "data/img/team-d8584d747e4f.webp",
+    "score": "95/4"
+   },
+   "winner": "Belgrano-W",
+   "winBy": "6 wickets",
+   "result": "resulted",
+   "url": "https://www.cricketargentina.com/match/27914854"
+  },
   {
    "id": 28523191,
    "start": "2026-11-28T13:15:57.000Z",
@@ -163,29 +209,6 @@
    "winBy": "7 runs",
    "result": "resulted",
    "url": "https://www.cricketargentina.com/match/28523159"
-  },
-  {
-   "id": 28476132,
-   "start": "2026-11-23T13:11:59.000Z",
-   "status": "past",
-   "competition": "Womens HP Summer League",
-   "round": "Super Knockout",
-   "ground": "Corimayo",
-   "overs": 20,
-   "a": {
-    "name": "Flamingos OG",
-    "logo": "data/img/team-386f6ad97f29.webp",
-    "score": "107/5"
-   },
-   "b": {
-    "name": "Flamingos New Generation",
-    "logo": "data/img/team-d4d9995b3620.webp",
-    "score": "108/2"
-   },
-   "winner": "Flamingos New Generation",
-   "winBy": "8 wickets",
-   "result": "resulted",
-   "url": "https://www.cricketargentina.com/match/28476132"
   }
  ],
  "news": [
