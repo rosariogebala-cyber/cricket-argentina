@@ -1,52 +1,6 @@
 {
- "updated": "2026-11-28T23:43:00+00:00",
+ "updated": "2026-11-29T07:33:04+00:00",
  "upcoming": [
-  {
-   "id": 27914854,
-   "start": "2026-11-29T12:00:00.000Z",
-   "status": "upcoming",
-   "competition": "Women Div 1 - Primera Mujeres",
-   "round": "League Matches",
-   "ground": "St Georges Quilmes",
-   "overs": 20,
-   "a": {
-    "name": "Bedes-W",
-    "logo": "data/img/team-b9f37a658e40.webp",
-    "score": ""
-   },
-   "b": {
-    "name": "Belgrano-W",
-    "logo": "data/img/team-d8584d747e4f.webp",
-    "score": ""
-   },
-   "winner": "",
-   "winBy": "",
-   "result": "",
-   "url": "https://www.cricketargentina.com/match/27914854"
-  },
-  {
-   "id": 27914852,
-   "start": "2026-11-29T13:00:00.000Z",
-   "status": "upcoming",
-   "competition": "Women Div 1 - Primera Mujeres",
-   "round": "League Matches",
-   "ground": "Corimayo",
-   "overs": 20,
-   "a": {
-    "name": "San Albano (Women)",
-    "logo": "data/img/team-b1ac3c920016.webp",
-    "score": ""
-   },
-   "b": {
-    "name": "Lomas-W ",
-    "logo": "data/img/team-ffd9f727053a.webp",
-    "score": ""
-   },
-   "winner": "",
-   "winBy": "",
-   "result": "",
-   "url": "https://www.cricketargentina.com/match/27914852"
-  },
   {
    "id": 27955545,
    "start": "2026-12-05T14:00:00.000Z",
