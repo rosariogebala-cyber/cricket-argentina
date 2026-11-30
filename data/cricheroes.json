@@ -1,29 +1,6 @@
 {
- "updated": "2026-11-29T17:55:02+00:00",
+ "updated": "2026-11-30T00:21:38+00:00",
  "upcoming": [
-  {
-   "id": 27914852,
-   "start": "2026-11-29T13:18:00.000Z",
-   "status": "live",
-   "competition": "Women Div 1 - Primera Mujeres",
-   "round": "League Matches",
-   "ground": "Corimayo",
-   "overs": 20,
-   "a": {
-    "name": "Lomas-W ",
-    "logo": "data/img/team-ffd9f727053a.webp",
-    "score": "175/3"
-   },
-   "b": {
-    "name": "San Albano (Women)",
-    "logo": "data/img/team-b1ac3c920016.webp",
-    "score": "141/5"
-   },
-   "winner": "",
-   "winBy": "",
-   "result": "",
-   "url": "https://www.cricketargentina.com/match/27914852"
-  },
   {
    "id": 27955545,
    "start": "2026-12-05T14:00:00.000Z",
@@ -94,6 +71,29 @@
    "winBy": "6 wickets",
    "result": "resulted",
    "url": "https://www.cricketargentina.com/match/27914854"
+  },
+  {
+   "id": 27914852,
+   "start": "2026-11-29T13:09:04.000Z",
+   "status": "past",
+   "competition": "Women Div 1 - Primera Mujeres",
+   "round": "League Matches",
+   "ground": "Corimayo",
+   "overs": 20,
+   "a": {
+    "name": "Lomas-W ",
+    "logo": "data/img/team-ffd9f727053a.webp",
+    "score": "175/3"
+   },
+   "b": {
+    "name": "San Albano (Women)",
+    "logo": "data/img/team-b1ac3c920016.webp",
+    "score": "159/6"
+   },
+   "winner": "Lomas-W ",
+   "winBy": "16 runs",
+   "result": "resulted",
+   "url": "https://www.cricketargentina.com/match/27914852"
   },
   {
    "id": 28523191,
@@ -186,29 +186,6 @@
    "winBy": "6 wickets",
    "result": "resulted",
    "url": "https://www.cricketargentina.com/match/28523143"
-  },
-  {
-   "id": 28523159,
-   "start": "2026-11-28T18:02:00.000Z",
-   "status": "past",
-   "competition": "Division 1 - Primera Masculina",
-   "round": "League Matches",
-   "ground": "St Georges Quilmes",
-   "overs": 20,
-   "a": {
-    "name": "Lomas (Div. 1)",
-    "logo": "data/img/team-f18a78238353.webp",
-    "score": "139/9"
-   },
-   "b": {
-    "name": "Old Georgian Club (Div. 1)",
-    "logo": "data/img/team-e4dcffb1e80b.webp",
-    "score": "132/6"
-   },
-   "winner": "Lomas (Div. 1)",
-   "winBy": "7 runs",
-   "result": "resulted",
-   "url": "https://www.cricketargentina.com/match/28523159"
   }
  ],
  "news": [
