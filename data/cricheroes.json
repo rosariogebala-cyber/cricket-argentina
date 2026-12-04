@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:55:25+00:00",
+ "updated": "2026-12-04T22:32:02+00:00",
  "upcoming": [
   {
    "id": 28698274,
@@ -331,6 +331,13 @@
  ],
  "albums": [
   {
+   "title": "Torneos 2026-2027 | Segunda División Masculino",
+   "date": "2026-12-04T12:07:00.000Z",
+   "count": 16,
+   "image": "data/img/album-0453423bdd8b.webp",
+   "url": "https://www.cricketargentina.com/media/albums"
+  },
+  {
    "title": "Torneos 2026-2027 | Primera División Masculino",
    "date": "2026-12-04T11:01:00.000Z",
    "count": 21,
@@ -349,13 +356,6 @@
    "date": "2026-10-07T10:12:00.000Z",
    "count": 25,
    "image": "data/img/album-25d30361605f.webp",
-   "url": "https://www.cricketargentina.com/media/albums"
-  },
-  {
-   "title": "Curso de Coaching ICC Nivel 1 2026",
-   "date": "2026-09-22T09:40:00.000Z",
-   "count": 13,
-   "image": "data/img/album-1c12926e09ac.webp",
    "url": "https://www.cricketargentina.com/media/albums"
   }
  ],
