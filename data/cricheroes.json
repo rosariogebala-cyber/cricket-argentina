@@ -1,74 +1,28 @@
 {
- "updated": "2026-12-04T22:32:02+00:00",
+ "updated": "2026-12-05T07:53:15+00:00",
  "upcoming": [
   {
-   "id": 28698274,
-   "start": "2026-12-05T13:00:00.000Z",
-   "status": "upcoming",
-   "competition": "Division 2 (Segunda Division)",
-   "round": "League Matches",
-   "ground": "St Georges Quilmes",
-   "overs": 20,
-   "a": {
-    "name": "Bedes (Div. 2)",
-    "logo": "data/img/team-a2dfd3a48f5d.webp",
-    "score": ""
-   },
-   "b": {
-    "name": "Old Georgian Club (Div. 2)",
-    "logo": "data/img/team-397292482619.webp",
-    "score": ""
-   },
-   "winner": "",
-   "winBy": "",
-   "result": "",
-   "url": "https://www.cricketargentina.com/match/28698274"
-  },
-  {
-   "id": 27955545,
-   "start": "2026-12-05T14:00:00.000Z",
-   "status": "upcoming",
-   "competition": "Womens HP Summer League",
-   "round": "Super Knockout",
-   "ground": "Belgrano Athletic Club",
-   "overs": 20,
-   "a": {
-    "name": "Flamingos New Generation",
-    "logo": "data/img/team-d4d9995b3620.webp",
-    "score": ""
-   },
-   "b": {
-    "name": "Belgrano A (Div. 2)",
-    "logo": "data/img/team-1bcd19dde736.webp",
-    "score": ""
-   },
-   "winner": "",
-   "winBy": "",
-   "result": "",
-   "url": "https://www.cricketargentina.com/match/27955545"
-  },
-  {
-   "id": 28698296,
-   "start": "2026-12-06T12:00:00.000Z",
+   "id": 28698290,
+   "start": "2026-12-06T13:00:00.000Z",
    "status": "upcoming",
    "competition": "Women Div 1 - Primera Mujeres",
    "round": "League Matches",
-   "ground": "Corimayo",
+   "ground": "Links",
    "overs": 20,
    "a": {
-    "name": "Bedes-W",
-    "logo": "data/img/team-b9f37a658e40.webp",
+    "name": "Lomas-W ",
+    "logo": "data/img/team-ffd9f727053a.webp",
     "score": ""
    },
    "b": {
-    "name": "San Albano (Women)",
-    "logo": "data/img/team-b1ac3c920016.webp",
+    "name": "Belgrano-W",
+    "logo": "data/img/team-d8584d747e4f.webp",
     "score": ""
    },
    "winner": "",
    "winBy": "",
    "result": "",
-   "url": "https://www.cricketargentina.com/match/28698296"
+   "url": "https://www.cricketargentina.com/match/28698290"
   },
   {
    "id": 28698253,
@@ -94,27 +48,27 @@
    "url": "https://www.cricketargentina.com/match/28698253"
   },
   {
-   "id": 28698290,
-   "start": "2026-12-06T13:00:00.000Z",
+   "id": 28698296,
+   "start": "2026-12-06T12:00:00.000Z",
    "status": "upcoming",
    "competition": "Women Div 1 - Primera Mujeres",
    "round": "League Matches",
-   "ground": "Links",
+   "ground": "Corimayo",
    "overs": 20,
    "a": {
-    "name": "Lomas-W ",
-    "logo": "data/img/team-ffd9f727053a.webp",
+    "name": "Bedes-W",
+    "logo": "data/img/team-b9f37a658e40.webp",
     "score": ""
    },
    "b": {
-    "name": "Belgrano-W",
-    "logo": "data/img/team-d8584d747e4f.webp",
+    "name": "San Albano (Women)",
+    "logo": "data/img/team-b1ac3c920016.webp",
     "score": ""
    },
    "winner": "",
    "winBy": "",
    "result": "",
-   "url": "https://www.cricketargentina.com/match/28698290"
+   "url": "https://www.cricketargentina.com/match/28698296"
   },
   {
    "id": 28698264,
