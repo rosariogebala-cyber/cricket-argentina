@@ -1,29 +1,6 @@
 {
- "updated": "2026-12-06T17:55:38+00:00",
+ "updated": "2026-12-08T04:26:15+00:00",
  "upcoming": [
-  {
-   "id": 28698264,
-   "start": "2026-12-08T13:00:00.000Z",
-   "status": "upcoming",
-   "competition": "Division 2 (Segunda Division)",
-   "round": "League Matches",
-   "ground": "Links",
-   "overs": 20,
-   "a": {
-    "name": "Bedes (Div. 2)",
-    "logo": "data/img/team-a2dfd3a48f5d.webp",
-    "score": ""
-   },
-   "b": {
-    "name": "Lomas (Div. 2)",
-    "logo": "data/img/team-ea317b66ea3b.webp",
-    "score": ""
-   },
-   "winner": "",
-   "winBy": "",
-   "result": "",
-   "url": "https://www.cricketargentina.com/match/28698264"
-  },
   {
    "id": 27955561,
    "start": "2026-12-12T14:00:00.000Z",
