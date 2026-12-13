@@ -1,7 +1,76 @@
 {
- "updated": "2026-12-13T05:58:32+00:00",
+ "updated": "2026-12-13T21:44:11+00:00",
  "upcoming": [],
  "results": [
+  {
+   "id": 28935503,
+   "start": "2026-12-13T17:30:00.000Z",
+   "status": "past",
+   "competition": "Division 1 - Primera Masculina",
+   "round": "League Matches",
+   "ground": "Belgrano AC",
+   "overs": 20,
+   "a": {
+    "name": "Lomas (Div. 1)",
+    "logo": "data/img/team-f18a78238353.webp",
+    "score": "74/9"
+   },
+   "b": {
+    "name": "Belgrano Lions",
+    "logo": "data/img/team-0e7d0fe2faf6.webp",
+    "score": "79/1"
+   },
+   "winner": "Belgrano Lions",
+   "winBy": "9 wickets",
+   "result": "resulted",
+   "url": "https://www.cricketargentina.com/match/28935503"
+  },
+  {
+   "id": 28937495,
+   "start": "2026-12-13T18:04:29.000Z",
+   "status": "past",
+   "competition": "Women Div 1 - Primera Mujeres",
+   "round": "League Matches",
+   "ground": "St Georges Quilmes",
+   "overs": 20,
+   "a": {
+    "name": "Bedes-W",
+    "logo": "data/img/team-b9f37a658e40.webp",
+    "score": "94/10"
+   },
+   "b": {
+    "name": "Lomas-W ",
+    "logo": "data/img/team-ffd9f727053a.webp",
+    "score": "96/4"
+   },
+   "winner": "Lomas-W ",
+   "winBy": "6 wickets",
+   "result": "resulted",
+   "url": "https://www.cricketargentina.com/match/28937495"
+  },
+  {
+   "id": 28836371,
+   "start": "2026-12-13T13:00:00.000Z",
+   "status": "past",
+   "competition": "Women Div 1 - Primera Mujeres",
+   "round": "League Matches",
+   "ground": "Belgrano AC",
+   "overs": 20,
+   "a": {
+    "name": "Belgrano-W",
+    "logo": "data/img/team-d8584d747e4f.webp",
+    "score": "173/4"
+   },
+   "b": {
+    "name": "San Albano (Women)",
+    "logo": "data/img/team-b1ac3c920016.webp",
+    "score": "108/3"
+   },
+   "winner": "Belgrano-W",
+   "winBy": "65 runs",
+   "result": "resulted",
+   "url": "https://www.cricketargentina.com/match/28836371"
+  },
   {
    "id": 28836312,
    "start": "2026-12-12T17:28:27.000Z",
@@ -24,75 +93,6 @@
    "winBy": "58 runs",
    "result": "resulted",
    "url": "https://www.cricketargentina.com/match/28836312"
-  },
-  {
-   "id": 28884854,
-   "start": "2026-12-12T13:34:36.000Z",
-   "status": "past",
-   "competition": "Division 2 (Segunda Division)",
-   "round": "League Matches",
-   "ground": "Belgrano AC",
-   "overs": 20,
-   "a": {
-    "name": "Belgrano A (Div. 2)",
-    "logo": "data/img/team-1bcd19dde736.webp",
-    "score": "99/10"
-   },
-   "b": {
-    "name": "Belgrano B (Div. 2)",
-    "logo": "data/img/team-c6a641474b7d.webp",
-    "score": "100/3"
-   },
-   "winner": "Belgrano B (Div. 2)",
-   "winBy": "7 wickets",
-   "result": "resulted",
-   "url": "https://www.cricketargentina.com/match/28884854"
-  },
-  {
-   "id": 28836348,
-   "start": "2026-12-12T13:01:49.000Z",
-   "status": "past",
-   "competition": "Division 2 (Segunda Division)",
-   "round": "League Matches",
-   "ground": "St Georges Quilmes",
-   "overs": 20,
-   "a": {
-    "name": "Lomas (Div. 2)",
-    "logo": "data/img/team-ea317b66ea3b.webp",
-    "score": "136/5"
-   },
-   "b": {
-    "name": "Hurlingham Club (Div. 2)",
-    "logo": "data/img/team-4985a004330d.webp",
-    "score": "108/10"
-   },
-   "winner": "Lomas (Div. 2)",
-   "winBy": "28 runs",
-   "result": "resulted",
-   "url": "https://www.cricketargentina.com/match/28836348"
-  },
-  {
-   "id": 28836321,
-   "start": "2026-12-12T17:43:35.000Z",
-   "status": "past",
-   "competition": "Division 1 - Primera Masculina",
-   "round": "League Matches",
-   "ground": "Hurlingham Club",
-   "overs": 20,
-   "a": {
-    "name": "Hurlingham Club (Div. 2)",
-    "logo": "data/img/team-4985a004330d.webp",
-    "score": "150/5"
-   },
-   "b": {
-    "name": "Lomas (Div. 1)",
-    "logo": "data/img/team-f18a78238353.webp",
-    "score": "152/4"
-   },
-   "winner": "Lomas (Div. 1)",
-   "winBy": "6 wickets",
-   "result": "resulted",
-   "url": "https://www.cricketargentina.com/match/28836321"
   },
   {
    "id": 28836342,
@@ -118,27 +118,27 @@
    "url": "https://www.cricketargentina.com/match/28836342"
   },
   {
-   "id": 28836302,
-   "start": "2026-12-12T18:04:28.000Z",
+   "id": 28836348,
+   "start": "2026-12-12T13:01:49.000Z",
    "status": "past",
-   "competition": "Division 1 - Primera Masculina",
+   "competition": "Division 2 (Segunda Division)",
    "round": "League Matches",
-   "ground": "Belgrano AC",
+   "ground": "St Georges Quilmes",
    "overs": 20,
    "a": {
-    "name": "Belgrano Lions",
-    "logo": "data/img/team-0e7d0fe2faf6.webp",
-    "score": "186/7"
+    "name": "Lomas (Div. 2)",
+    "logo": "data/img/team-ea317b66ea3b.webp",
+    "score": "136/5"
    },
    "b": {
-    "name": "Belgrano Bears",
-    "logo": "data/img/team-3aaec4b37d5c.webp",
-    "score": "159/6"
+    "name": "Hurlingham Club (Div. 2)",
+    "logo": "data/img/team-4985a004330d.webp",
+    "score": "108/10"
    },
-   "winner": "Belgrano Lions",
-   "winBy": "27 runs",
+   "winner": "Lomas (Div. 2)",
+   "winBy": "28 runs",
    "result": "resulted",
-   "url": "https://www.cricketargentina.com/match/28836302"
+   "url": "https://www.cricketargentina.com/match/28836348"
   }
  ],
  "news": [
