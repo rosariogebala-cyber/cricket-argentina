@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-13T21:44:11+00:00",
- "upcoming": [],
+ "updated": "2026-12-15T12:02:14+00:00",
+ "upcoming": [
+  {
+   "id": 28964549,
+   "start": "2026-12-16T22:00:00.000Z",
+   "status": "upcoming",
+   "competition": "Division 1 - Primera Masculina",
+   "round": "League Matches",
+   "ground": "Belgrano AC",
+   "overs": 20,
+   "a": {
+    "name": "Belgrano Lions",
+    "logo": "data/img/team-0e7d0fe2faf6.webp",
+    "score": ""
+   },
+   "b": {
+    "name": "Hurlingham Club (Div. 1)",
+    "logo": "data/img/team-4985a004330d.webp",
+    "score": ""
+   },
+   "winner": "",
+   "winBy": "",
+   "result": "",
+   "url": "https://www.cricketargentina.com/match/28964549"
+  },
+  {
+   "id": 28964502,
+   "start": "2026-12-17T22:00:00.000Z",
+   "status": "upcoming",
+   "competition": "Division 2 (Segunda Division)",
+   "round": "League Matches",
+   "ground": "Belgrano AC",
+   "overs": 20,
+   "a": {
+    "name": "Belgrano A (Div. 2)",
+    "logo": "data/img/team-1bcd19dde736.webp",
+    "score": ""
+   },
+   "b": {
+    "name": "Lomas (Div. 2)",
+    "logo": "data/img/team-ea317b66ea3b.webp",
+    "score": ""
+   },
+   "winner": "",
+   "winBy": "",
+   "result": "",
+   "url": "https://www.cricketargentina.com/match/28964502"
+  },
+  {
+   "id": 28966293,
+   "start": "2026-12-19T17:30:00.000Z",
+   "status": "upcoming",
+   "competition": "Division 1 - Primera Masculina",
+   "round": "League Matches",
+   "ground": "Belgrano AC",
+   "overs": 20,
+   "a": {
+    "name": "Lomas (Div. 1)",
+    "logo": "data/img/team-f18a78238353.webp",
+    "score": ""
+   },
+   "b": {
+    "name": "Belgrano Lions",
+    "logo": "data/img/team-0e7d0fe2faf6.webp",
+    "score": ""
+   },
+   "winner": "",
+   "winBy": "",
+   "result": "",
+   "url": "https://www.cricketargentina.com/match/28966293"
+  }
+ ],
  "results": [
   {
    "id": 28935503,
@@ -131,7 +201,7 @@
     "score": "136/5"
    },
    "b": {
-    "name": "Hurlingham Club (Div. 2)",
+    "name": "Hurlingham Club (Div. 1)",
     "logo": "data/img/team-4985a004330d.webp",
     "score": "108/10"
    },
