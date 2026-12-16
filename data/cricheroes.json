@@ -1,29 +1,6 @@
 {
- "updated": "2026-12-15T12:02:14+00:00",
+ "updated": "2026-12-16T05:58:23+00:00",
  "upcoming": [
-  {
-   "id": 28964549,
-   "start": "2026-12-16T22:00:00.000Z",
-   "status": "upcoming",
-   "competition": "Division 1 - Primera Masculina",
-   "round": "League Matches",
-   "ground": "Belgrano AC",
-   "overs": 20,
-   "a": {
-    "name": "Belgrano Lions",
-    "logo": "data/img/team-0e7d0fe2faf6.webp",
-    "score": ""
-   },
-   "b": {
-    "name": "Hurlingham Club (Div. 1)",
-    "logo": "data/img/team-4985a004330d.webp",
-    "score": ""
-   },
-   "winner": "",
-   "winBy": "",
-   "result": "",
-   "url": "https://www.cricketargentina.com/match/28964549"
-  },
   {
    "id": 28964502,
    "start": "2026-12-17T22:00:00.000Z",
@@ -72,6 +49,29 @@
   }
  ],
  "results": [
+  {
+   "id": 28964493,
+   "start": "2026-12-15T22:06:02.000Z",
+   "status": "past",
+   "competition": "Division 2 (Segunda Division)",
+   "round": "League Matches",
+   "ground": "Belgrano AC",
+   "overs": 20,
+   "a": {
+    "name": "Belgrano A (Div. 2)",
+    "logo": "data/img/team-1bcd19dde736.webp",
+    "score": "235/8"
+   },
+   "b": {
+    "name": "Bedes (Div. 2)",
+    "logo": "data/img/team-a2dfd3a48f5d.webp",
+    "score": "88/10"
+   },
+   "winner": "Belgrano A (Div. 2)",
+   "winBy": "147 runs",
+   "result": "resulted",
+   "url": "https://www.cricketargentina.com/match/28964493"
+  },
   {
    "id": 28935503,
    "start": "2026-12-13T17:30:00.000Z",
@@ -186,29 +186,6 @@
    "winBy": "6 wickets",
    "result": "resulted",
    "url": "https://www.cricketargentina.com/match/28836342"
-  },
-  {
-   "id": 28836348,
-   "start": "2026-12-12T13:01:49.000Z",
-   "status": "past",
-   "competition": "Division 2 (Segunda Division)",
-   "round": "League Matches",
-   "ground": "St Georges Quilmes",
-   "overs": 20,
-   "a": {
-    "name": "Lomas (Div. 2)",
-    "logo": "data/img/team-ea317b66ea3b.webp",
-    "score": "136/5"
-   },
-   "b": {
-    "name": "Hurlingham Club (Div. 1)",
-    "logo": "data/img/team-4985a004330d.webp",
-    "score": "108/10"
-   },
-   "winner": "Lomas (Div. 2)",
-   "winBy": "28 runs",
-   "result": "resulted",
-   "url": "https://www.cricketargentina.com/match/28836348"
   }
  ],
  "news": [
