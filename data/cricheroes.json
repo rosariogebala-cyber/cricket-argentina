@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-17T05:56:58+00:00",
+ "updated": "2026-12-17T13:12:48+00:00",
  "upcoming": [
+  {
+   "id": 28998651,
+   "start": "2026-12-18T22:00:00.000Z",
+   "status": "upcoming",
+   "competition": "Division 2 (Segunda Division)",
+   "round": "League Matches",
+   "ground": "Belgrano AC",
+   "overs": 20,
+   "a": {
+    "name": "Bedes (Div. 2)",
+    "logo": "data/img/team-a2dfd3a48f5d.webp",
+    "score": ""
+   },
+   "b": {
+    "name": "Belgrano B (Div. 2)",
+    "logo": "data/img/team-c6a641474b7d.webp",
+    "score": ""
+   },
+   "winner": "",
+   "winBy": "",
+   "result": "",
+   "url": "https://www.cricketargentina.com/match/28998651"
+  },
   {
    "id": 28966293,
    "start": "2026-12-19T17:30:00.000Z",
