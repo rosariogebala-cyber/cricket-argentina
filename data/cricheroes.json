@@ -1,29 +1,6 @@
 {
- "updated": "2026-12-17T00:09:26+00:00",
+ "updated": "2026-12-17T05:56:58+00:00",
  "upcoming": [
-  {
-   "id": 28990379,
-   "start": "2026-12-16T22:05:00.000Z",
-   "status": "live",
-   "competition": "Womens HP Summer League",
-   "round": "Super Knockout",
-   "ground": "St Georges Quilmes",
-   "overs": 20,
-   "a": {
-    "name": "Belgrano B (Div. 2)",
-    "logo": "data/img/team-c6a641474b7d.webp",
-    "score": "134/6"
-   },
-   "b": {
-    "name": "Flamingos New Generation",
-    "logo": "data/img/team-d4d9995b3620.webp",
-    "score": "9/1"
-   },
-   "winner": "",
-   "winBy": "",
-   "result": "",
-   "url": "https://www.cricketargentina.com/match/28990379"
-  },
   {
    "id": 28966293,
    "start": "2026-12-19T17:30:00.000Z",
@@ -49,6 +26,29 @@
   }
  ],
  "results": [
+  {
+   "id": 28990379,
+   "start": "2026-12-16T22:05:00.000Z",
+   "status": "past",
+   "competition": "Womens HP Summer League",
+   "round": "Super Knockout",
+   "ground": "St Georges Quilmes",
+   "overs": 20,
+   "a": {
+    "name": "Belgrano B (Div. 2)",
+    "logo": "data/img/team-c6a641474b7d.webp",
+    "score": "134/6"
+   },
+   "b": {
+    "name": "Flamingos New Generation",
+    "logo": "data/img/team-d4d9995b3620.webp",
+    "score": "130/9"
+   },
+   "winner": "Belgrano B (Div. 2)",
+   "winBy": "4 runs",
+   "result": "resulted",
+   "url": "https://www.cricketargentina.com/match/28990379"
+  },
   {
    "id": 28964493,
    "start": "2026-12-15T22:06:02.000Z",
@@ -163,29 +163,6 @@
    "winBy": "58 runs",
    "result": "resulted",
    "url": "https://www.cricketargentina.com/match/28836312"
-  },
-  {
-   "id": 28836342,
-   "start": "2026-12-12T13:00:00.000Z",
-   "status": "past",
-   "competition": "Division 2 (Segunda Division)",
-   "round": "League Matches",
-   "ground": "Corimayo",
-   "overs": 20,
-   "a": {
-    "name": "Old Georgian Club (Div. 2)",
-    "logo": "data/img/team-397292482619.webp",
-    "score": "50/10"
-   },
-   "b": {
-    "name": "San Albano (Div. 2)",
-    "logo": "data/img/team-47121b13b4fb.webp",
-    "score": "51/4"
-   },
-   "winner": "San Albano (Div. 2)",
-   "winBy": "6 wickets",
-   "result": "resulted",
-   "url": "https://www.cricketargentina.com/match/28836342"
   }
  ],
  "news": [
