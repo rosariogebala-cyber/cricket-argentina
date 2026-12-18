@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T00:39:05+00:00",
+ "updated": "2026-12-18T17:44:01+00:00",
  "upcoming": [
   {
    "id": 28966293,
-   "start": "2026-12-19T17:30:00.000Z",
+   "start": "2026-12-19T15:30:00.000Z",
    "status": "upcoming",
    "competition": "Division 1 - Primera Masculina",
    "round": "League Matches",
@@ -27,6 +27,29 @@
  ],
  "results": [
   {
+   "id": 28964502,
+   "start": "2026-12-17T22:00:00.000Z",
+   "status": "past",
+   "competition": "Division 2 (Segunda Division)",
+   "round": "League Matches",
+   "ground": "Belgrano AC",
+   "overs": 20,
+   "a": {
+    "name": "Belgrano A (Div. 2)",
+    "logo": "data/img/team-1bcd19dde736.webp",
+    "score": ""
+   },
+   "b": {
+    "name": "Lomas (Div. 2)",
+    "logo": "data/img/team-ea317b66ea3b.webp",
+    "score": ""
+   },
+   "winner": "",
+   "winBy": "rain",
+   "result": "abandoned",
+   "url": "https://www.cricketargentina.com/match/28964502"
+  },
+  {
    "id": 28990379,
    "start": "2026-12-16T22:05:00.000Z",
    "status": "past",
@@ -48,6 +71,29 @@
    "winBy": "4 runs",
    "result": "resulted",
    "url": "https://www.cricketargentina.com/match/28990379"
+  },
+  {
+   "id": 28964549,
+   "start": "2026-12-16T22:00:00.000Z",
+   "status": "past",
+   "competition": "Division 1 - Primera Masculina",
+   "round": "League Matches",
+   "ground": "Belgrano AC",
+   "overs": 20,
+   "a": {
+    "name": "Belgrano Lions",
+    "logo": "data/img/team-0e7d0fe2faf6.webp",
+    "score": ""
+   },
+   "b": {
+    "name": "Hurlingham Club (Div. 1)",
+    "logo": "data/img/team-4985a004330d.webp",
+    "score": ""
+   },
+   "winner": "",
+   "winBy": "rain",
+   "result": "abandoned",
+   "url": "https://www.cricketargentina.com/match/28964549"
   },
   {
    "id": 28964493,
@@ -117,52 +163,6 @@
    "winBy": "6 wickets",
    "result": "resulted",
    "url": "https://www.cricketargentina.com/match/28937495"
-  },
-  {
-   "id": 28836371,
-   "start": "2026-12-13T13:00:00.000Z",
-   "status": "past",
-   "competition": "Women Div 1 - Primera Mujeres",
-   "round": "League Matches",
-   "ground": "Belgrano AC",
-   "overs": 20,
-   "a": {
-    "name": "Belgrano-W",
-    "logo": "data/img/team-d8584d747e4f.webp",
-    "score": "173/4"
-   },
-   "b": {
-    "name": "San Albano (Women)",
-    "logo": "data/img/team-b1ac3c920016.webp",
-    "score": "108/3"
-   },
-   "winner": "Belgrano-W",
-   "winBy": "65 runs",
-   "result": "resulted",
-   "url": "https://www.cricketargentina.com/match/28836371"
-  },
-  {
-   "id": 28836312,
-   "start": "2026-12-12T17:28:27.000Z",
-   "status": "past",
-   "competition": "Division 1 - Primera Masculina",
-   "round": "League Matches",
-   "ground": "Tamiami Park",
-   "overs": 20,
-   "a": {
-    "name": "Old Georgian Club (Div. 1)",
-    "logo": "data/img/team-e4dcffb1e80b.webp",
-    "score": "160/5"
-   },
-   "b": {
-    "name": "San Albano (Div. 1)",
-    "logo": "data/img/team-629d64071a4a.webp",
-    "score": "102/10"
-   },
-   "winner": "Old Georgian Club (Div. 1)",
-   "winBy": "58 runs",
-   "result": "resulted",
-   "url": "https://www.cricketargentina.com/match/28836312"
   }
  ],
  "news": [
