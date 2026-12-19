@@ -1,6 +1,75 @@
 {
- "updated": "2026-12-19T12:16:50+00:00",
+ "updated": "2026-12-19T17:12:11+00:00",
  "upcoming": [
+  {
+   "id": 29051859,
+   "start": "2026-12-19T15:30:00.000Z",
+   "status": "live",
+   "competition": "Division 1 - Primera Masculina",
+   "round": "Final",
+   "ground": "St Georges Quilmes",
+   "overs": 20,
+   "a": {
+    "name": "Lomas (Div. 1)",
+    "logo": "data/img/team-f18a78238353.webp",
+    "score": "172/7"
+   },
+   "b": {
+    "name": "Belgrano Lions",
+    "logo": "data/img/team-0e7d0fe2faf6.webp",
+    "score": "Yet to bat"
+   },
+   "winner": "",
+   "winBy": "",
+   "result": "",
+   "url": "https://www.cricketargentina.com/match/29051859"
+  },
+  {
+   "id": 29053143,
+   "start": "2026-12-19T13:02:31.000Z",
+   "status": "live",
+   "competition": "Division 1 - Primera Masculina",
+   "round": "Final",
+   "ground": "Hurlingham Club",
+   "overs": 20,
+   "a": {
+    "name": "San Albano (Div. 1)",
+    "logo": "data/img/team-629d64071a4a.webp",
+    "score": "128/3"
+   },
+   "b": {
+    "name": "Hurlingham Club (Div. 1)",
+    "logo": "data/img/team-4985a004330d.webp",
+    "score": "Yet to bat"
+   },
+   "winner": "",
+   "winBy": "",
+   "result": "",
+   "url": "https://www.cricketargentina.com/match/29053143"
+  },
+  {
+   "id": 29056069,
+   "start": "2026-12-19T15:00:11.000Z",
+   "status": "live",
+   "competition": "Division 1 - Primera Masculina",
+   "round": "Final",
+   "ground": "Hurlingham Club",
+   "overs": 20,
+   "a": {
+    "name": "Hurlingham Club (Div. 1)",
+    "logo": "data/img/team-4985a004330d.webp",
+    "score": "109/10"
+   },
+   "b": {
+    "name": "San Albano (Div. 1)",
+    "logo": "data/img/team-629d64071a4a.webp",
+    "score": "Yet to bat"
+   },
+   "winner": "",
+   "winBy": "",
+   "result": "",
+   "url": "https://www.cricketargentina.com/match/29056069"
+  },
   {
    "id": 29051835,
    "start": "2026-12-20T13:00:00.000Z",
