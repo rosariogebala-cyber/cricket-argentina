@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-19T05:18:07+00:00",
- "upcoming": [],
+ "updated": "2026-12-19T12:16:50+00:00",
+ "upcoming": [
+  {
+   "id": 29051835,
+   "start": "2026-12-20T13:00:00.000Z",
+   "status": "upcoming",
+   "competition": "Women Div 1 - Primera Mujeres",
+   "round": "Final",
+   "ground": "Belgrano AC",
+   "overs": 20,
+   "a": {
+    "name": "Lomas-W ",
+    "logo": "data/img/team-ffd9f727053a.webp",
+    "score": ""
+   },
+   "b": {
+    "name": "Belgrano-W",
+    "logo": "data/img/team-d8584d747e4f.webp",
+    "score": ""
+   },
+   "winner": "",
+   "winBy": "",
+   "result": "",
+   "url": "https://www.cricketargentina.com/match/29051835"
+  }
+ ],
  "results": [
   {
    "id": 28998651,
