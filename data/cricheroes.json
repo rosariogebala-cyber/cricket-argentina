@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-20T05:07:38+00:00",
+ "updated": "2026-12-20T19:21:36+00:00",
  "upcoming": [],
  "results": [
+  {
+   "id": 29051835,
+   "start": "2026-12-20T13:00:00.000Z",
+   "status": "past",
+   "competition": "Women Div 1 - Primera Mujeres",
+   "round": "Final",
+   "ground": "Belgrano AC",
+   "overs": 20,
+   "a": {
+    "name": "Belgrano-W",
+    "logo": "data/img/team-d8584d747e4f.webp",
+    "score": "177/9"
+   },
+   "b": {
+    "name": "Lomas-W ",
+    "logo": "data/img/team-ffd9f727053a.webp",
+    "score": "99/8"
+   },
+   "winner": "Belgrano-W",
+   "winBy": "78 runs",
+   "result": "resulted",
+   "url": "https://www.cricketargentina.com/match/29051835"
+  },
   {
    "id": 29051859,
    "start": "2026-12-19T15:28:12.000Z",
@@ -116,29 +139,6 @@
    "winBy": "1 wicket",
    "result": "resulted",
    "url": "https://www.cricketargentina.com/match/28998651"
-  },
-  {
-   "id": 28964502,
-   "start": "2026-12-17T22:00:00.000Z",
-   "status": "past",
-   "competition": "Division 2 (Segunda Division)",
-   "round": "League Matches",
-   "ground": "Belgrano AC",
-   "overs": 20,
-   "a": {
-    "name": "Belgrano A (Div. 2)",
-    "logo": "data/img/team-1bcd19dde736.webp",
-    "score": ""
-   },
-   "b": {
-    "name": "Lomas (Div. 2)",
-    "logo": "data/img/team-ea317b66ea3b.webp",
-    "score": ""
-   },
-   "winner": "",
-   "winBy": "rain",
-   "result": "abandoned",
-   "url": "https://www.cricketargentina.com/match/28964502"
   }
  ],
  "news": [
