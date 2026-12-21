@@ -1,10 +1,11 @@
 {
- "updated": "2026-12-21T00:25:02+00:00",
- "upcoming": [
+ "updated": "2026-12-21T10:41:20+00:00",
+ "upcoming": [],
+ "results": [
   {
    "id": 29112489,
-   "start": "2026-12-20T21:41:00.000Z",
-   "status": "live",
+   "start": "2026-12-20T21:32:45.000Z",
+   "status": "past",
    "competition": "Warm Up Games (Partidos Amistosos)",
    "round": "Super Knockout",
    "ground": "St Georges Quilmes",
@@ -17,15 +18,13 @@
    "b": {
     "name": "Squirels",
     "logo": "data/img/team-76312f351f59.webp",
-    "score": "86/9"
+    "score": "121/9"
    },
-   "winner": "",
-   "winBy": "",
-   "result": "",
+   "winner": "Sharks",
+   "winBy": "57 runs",
+   "result": "resulted",
    "url": "https://www.cricketargentina.com/match/29112489"
-  }
- ],
- "results": [
+  },
   {
    "id": 29112458,
    "start": "2026-12-20T21:11:00.000Z",
@@ -73,27 +72,27 @@
    "url": "https://www.cricketargentina.com/match/29051835"
   },
   {
-   "id": 29053143,
-   "start": "2026-12-19T13:02:31.000Z",
+   "id": 29051881,
+   "start": "2026-12-19T19:11:13.000Z",
    "status": "past",
    "competition": "Division 1 - Primera Masculina",
-   "round": "Final",
-   "ground": "Hurlingham Club",
-   "overs": 20,
+   "round": "Third Position",
+   "ground": "Tamiami Park",
+   "overs": -1,
    "a": {
-    "name": "San Albano (Div. 1)",
-    "logo": "data/img/team-629d64071a4a.webp",
-    "score": "128/3"
+    "name": "Old Georgian Club (Div. 1)",
+    "logo": "data/img/team-e4dcffb1e80b.webp",
+    "score": "93/10"
    },
    "b": {
-    "name": "Hurlingham Club (Div. 1)",
-    "logo": "data/img/team-4985a004330d.webp",
-    "score": "109/10"
+    "name": "Belgrano Bears",
+    "logo": "data/img/team-3aaec4b37d5c.webp",
+    "score": "94/4"
    },
-   "winner": "San Albano (Div. 1)",
-   "winBy": "19 runs",
-   "result": "Resulted",
-   "url": "https://www.cricketargentina.com/match/29053143"
+   "winner": "Belgrano Bears",
+   "winBy": "6 wickets",
+   "result": "resulted",
+   "url": "https://www.cricketargentina.com/match/29051881"
   },
   {
    "id": 29051859,
@@ -117,29 +116,6 @@
    "winBy": "5 wickets",
    "result": "resulted",
    "url": "https://www.cricketargentina.com/match/29051859"
-  },
-  {
-   "id": 29051881,
-   "start": "2026-12-19T19:11:13.000Z",
-   "status": "past",
-   "competition": "Division 1 - Primera Masculina",
-   "round": "Third Position",
-   "ground": "Tamiami Park",
-   "overs": -1,
-   "a": {
-    "name": "Old Georgian Club (Div. 1)",
-    "logo": "data/img/team-e4dcffb1e80b.webp",
-    "score": "93/10"
-   },
-   "b": {
-    "name": "Belgrano Bears",
-    "logo": "data/img/team-3aaec4b37d5c.webp",
-    "score": "94/4"
-   },
-   "winner": "Belgrano Bears",
-   "winBy": "6 wickets",
-   "result": "resulted",
-   "url": "https://www.cricketargentina.com/match/29051881"
   },
   {
    "id": 29051909,
