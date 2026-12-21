@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:41:20+00:00",
+ "updated": "2026-12-21T21:06:11+00:00",
  "upcoming": [],
  "results": [
   {
@@ -143,6 +143,14 @@
  ],
  "news": [
   {
+   "title": "Todos los campeones de los torneos T20 2026",
+   "category": "LIGA LOCAL",
+   "date": "2026-12-21T16:13:00.000Z",
+   "excerpt": "Belgrano Lions en Primera División masculina, San Albano en Segunda División y Belgrano en Primera División femenina son los campeones de los torneos T20 2026. Las tres finales se…",
+   "image": "data/img/news-290e9b6e8627.webp",
+   "url": "https://www.cricketargentina.com/news/5420/Todos-los-campeones-de-los-torneos-T20-2026"
+  },
+  {
    "title": "Se entregaron los premios Jorge Newbery 2026 :  Pedro Barón se llevó el galardón en Cricket",
    "category": "INSTITUCIONAL",
    "date": "2026-12-04T12:20:00.000Z",
@@ -157,14 +165,6 @@
    "excerpt": "La selección femenina de Cricket, las Flamingos, ganaron 3 a 0 la serie disputada con el seleccionado de México. Las dirigidas por Gary Grewal disputaron tres partidos entre el…",
    "image": "data/img/news-e5220040f01b.webp",
    "url": "https://www.cricketargentina.com/news/5240/Las-Flamingos-se-quedaron-con-las-serie-con-M%C3%A9xico"
-  },
-  {
-   "title": "Nuevo encuentro de M9 y M12",
-   "category": "INSTITUCIONAL",
-   "date": "2026-10-07T13:39:00.000Z",
-   "excerpt": "Se realizó un nuevo encuentro de M9 y M12 en St George's College de Quilmes, donde participaron chicas y chicos de Old Georgian (OGC), Lomas Athletic (LAC) y San Albano (SAC). 54…",
-   "image": "data/img/news-90672fa61494.webp",
-   "url": "https://www.cricketargentina.com/news/5191/Nuevo-encuentro-de-M9-y-M12"
   }
  ],
  "albums": [
