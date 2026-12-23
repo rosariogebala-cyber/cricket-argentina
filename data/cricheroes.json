@@ -1,10 +1,11 @@
 {
- "updated": "2026-12-23T01:25:56+00:00",
- "upcoming": [
+ "updated": "2026-12-23T10:10:52+00:00",
+ "upcoming": [],
+ "results": [
   {
    "id": 29150810,
    "start": "2026-12-22T21:31:00.000Z",
-   "status": "live",
+   "status": "past",
    "competition": "Womens HP Summer League",
    "round": "Super Knockout",
    "ground": "Belgrano Athletic Club",
@@ -17,15 +18,13 @@
    "b": {
     "name": "Flamingos New Generation",
     "logo": "data/img/team-d4d9995b3620.webp",
-    "score": "99/7"
+    "score": "108/8"
    },
-   "winner": "",
-   "winBy": "",
-   "result": "",
+   "winner": "Flamingos OG",
+   "winBy": "5 runs",
+   "result": "resulted",
    "url": "https://www.cricketargentina.com/match/29150810"
-  }
- ],
- "results": [
+  },
   {
    "id": 29131036,
    "start": "2026-12-21T21:22:00.000Z",
@@ -140,29 +139,6 @@
    "winBy": "6 wickets",
    "result": "resulted",
    "url": "https://www.cricketargentina.com/match/29051881"
-  },
-  {
-   "id": 29051859,
-   "start": "2026-12-19T15:28:12.000Z",
-   "status": "past",
-   "competition": "Division 1 - Primera Masculina",
-   "round": "Final",
-   "ground": "St Georges Quilmes",
-   "overs": 20,
-   "a": {
-    "name": "Lomas (Div. 1)",
-    "logo": "data/img/team-f18a78238353.webp",
-    "score": "172/7"
-   },
-   "b": {
-    "name": "Belgrano Lions",
-    "logo": "data/img/team-0e7d0fe2faf6.webp",
-    "score": "176/5"
-   },
-   "winner": "Belgrano Lions",
-   "winBy": "5 wickets",
-   "result": "resulted",
-   "url": "https://www.cricketargentina.com/match/29051859"
   }
  ],
  "news": [
