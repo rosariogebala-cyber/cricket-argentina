@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-23T10:10:52+00:00",
- "upcoming": [],
+ "updated": "2026-12-24T01:30:21+00:00",
+ "upcoming": [
+  {
+   "id": 29168783,
+   "start": "2026-12-23T22:35:12.000Z",
+   "status": "live",
+   "competition": "Warm Up Games (Partidos Amistosos)",
+   "round": "Super Knockout",
+   "ground": "Belgrano AC",
+   "overs": 20,
+   "a": {
+    "name": "Belgrano (Div. 1)",
+    "logo": "data/img/team-a54b2fb1bb23.webp",
+    "score": "130/7"
+   },
+   "b": {
+    "name": "Belgrano Invitational XI",
+    "logo": "data/img/team-1afad1a0fb1f.webp",
+    "score": "126/10"
+   },
+   "winner": "",
+   "winBy": "",
+   "result": "",
+   "url": "https://www.cricketargentina.com/match/29168783"
+  }
+ ],
  "results": [
   {
    "id": 29150810,
