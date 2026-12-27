@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-24T10:28:12+00:00",
- "upcoming": [],
+ "updated": "2026-12-27T19:50:17+00:00",
+ "upcoming": [
+  {
+   "id": 29309640,
+   "start": "2026-12-27T18:21:38.000Z",
+   "status": "live",
+   "competition": "Warm Up Games (Partidos Amistosos)",
+   "round": "Super Knockout",
+   "ground": "Belgrano AC",
+   "overs": 25,
+   "a": {
+    "name": "Squirels",
+    "logo": "data/img/team-76312f351f59.webp",
+    "score": "140/4"
+   },
+   "b": {
+    "name": "Sharks",
+    "logo": "data/img/team-1d673adbd626.webp",
+    "score": "Yet to bat"
+   },
+   "winner": "",
+   "winBy": "",
+   "result": "",
+   "url": "https://www.cricketargentina.com/match/29309640"
+  }
+ ],
  "results": [
   {
    "id": 29168783,
