@@ -1,10 +1,11 @@
 {
- "updated": "2026-12-27T19:50:17+00:00",
- "upcoming": [
+ "updated": "2026-12-28T01:12:18+00:00",
+ "upcoming": [],
+ "results": [
   {
    "id": 29309640,
-   "start": "2026-12-27T18:21:38.000Z",
-   "status": "live",
+   "start": "2026-12-27T18:17:28.000Z",
+   "status": "past",
    "competition": "Warm Up Games (Partidos Amistosos)",
    "round": "Super Knockout",
    "ground": "Belgrano AC",
@@ -12,20 +13,18 @@
    "a": {
     "name": "Squirels",
     "logo": "data/img/team-76312f351f59.webp",
-    "score": "140/4"
+    "score": "213/6"
    },
    "b": {
     "name": "Sharks",
     "logo": "data/img/team-1d673adbd626.webp",
-    "score": "Yet to bat"
+    "score": "212/9"
    },
-   "winner": "",
-   "winBy": "",
-   "result": "",
+   "winner": "Squirels",
+   "winBy": "1 run",
+   "result": "resulted",
    "url": "https://www.cricketargentina.com/match/29309640"
-  }
- ],
- "results": [
+  },
   {
    "id": 29168783,
    "start": "2026-12-23T22:29:39.000Z",
@@ -96,29 +95,6 @@
    "url": "https://www.cricketargentina.com/match/29131036"
   },
   {
-   "id": 29051835,
-   "start": "2026-12-20T13:00:00.000Z",
-   "status": "past",
-   "competition": "Women Div 1 - Primera Mujeres",
-   "round": "Final",
-   "ground": "Belgrano AC",
-   "overs": 20,
-   "a": {
-    "name": "Belgrano-W",
-    "logo": "data/img/team-d8584d747e4f.webp",
-    "score": "177/9"
-   },
-   "b": {
-    "name": "Lomas-W ",
-    "logo": "data/img/team-ffd9f727053a.webp",
-    "score": "99/8"
-   },
-   "winner": "Belgrano-W",
-   "winBy": "78 runs",
-   "result": "resulted",
-   "url": "https://www.cricketargentina.com/match/29051835"
-  },
-  {
    "id": 29112489,
    "start": "2026-12-20T21:32:45.000Z",
    "status": "past",
@@ -142,27 +118,27 @@
    "url": "https://www.cricketargentina.com/match/29112489"
   },
   {
-   "id": 29112458,
-   "start": "2026-12-20T21:11:00.000Z",
+   "id": 29051835,
+   "start": "2026-12-20T13:00:00.000Z",
    "status": "past",
-   "competition": "Warm Up Games (Partidos Amistosos)",
-   "round": "Super Knockout",
+   "competition": "Women Div 1 - Primera Mujeres",
+   "round": "Final",
    "ground": "Belgrano AC",
    "overs": 20,
    "a": {
-    "name": "Sharks",
-    "logo": "data/img/team-1d673adbd626.webp",
-    "score": "4/3"
+    "name": "Belgrano-W",
+    "logo": "data/img/team-d8584d747e4f.webp",
+    "score": "177/9"
    },
    "b": {
-    "name": "Squirels",
-    "logo": "data/img/team-76312f351f59.webp",
-    "score": "Yet to bat"
+    "name": "Lomas-W ",
+    "logo": "data/img/team-ffd9f727053a.webp",
+    "score": "99/8"
    },
-   "winner": "",
-   "winBy": "abandoned",
-   "result": "abandoned",
-   "url": "https://www.cricketargentina.com/match/29112458"
+   "winner": "Belgrano-W",
+   "winBy": "78 runs",
+   "result": "resulted",
+   "url": "https://www.cricketargentina.com/match/29051835"
   }
  ],
  "news": [
