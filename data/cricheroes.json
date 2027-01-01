@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:43:03+00:00",
+ "updated": "2027-01-01T07:00:00+00:00",
  "upcoming": [],
  "results": [
   {
@@ -198,35 +198,35 @@
   }
  ],
  "leaders": {
-  "tournament": "Norte & Sur 2026",
+  "tournament": "Division 1 - Primera Masculina",
   "items": [
    {
     "label": "Carreras",
-    "value": "83",
-    "name": "Lautaro Musiani",
-    "team": "Sur XI (Div. 1)",
-    "photo": "data/img/player-b12da8e272fb.webp"
-   },
-   {
-    "label": "Strike rate",
-    "value": "160.00",
+    "value": "273",
     "name": "Tomas Rossi",
-    "team": "Norte XI (Div. 1)",
+    "team": "Belgrano Bears",
     "photo": "data/img/player-79e642d15186.webp"
    },
    {
-    "label": "Wickets",
-    "value": "5",
+    "label": "Strike rate",
+    "value": "207.21",
     "name": "Lucas Rossi",
-    "team": "Norte XI (Div. 1)",
+    "team": "Belgrano Lions",
     "photo": "data/img/player-461af9c9aa77.webp"
    },
    {
+    "label": "Wickets",
+    "value": "13",
+    "name": "Valentin Bur",
+    "team": "San Albano (Div. 1)",
+    "photo": "data/img/player-5de137da9cc5.webp"
+   },
+   {
     "label": "Economía",
-    "value": "1.10",
-    "name": "Cabrera Juan",
-    "team": "Norte XI (Div. 1)",
-    "photo": ""
+    "value": "2.00",
+    "name": "Boopathi Kannan",
+    "team": "Hurlingham Club (Div. 1)",
+    "photo": "data/img/player-885a69315f9d.webp"
    }
   ]
  }
